@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T01:29:32.574Z",
+ "updated": "2026-12-24T01:34:27.274Z",
  "age": "22",
  "members": 299,
- "bills": 22096,
- "voteBills": 1969,
- "voteBillsTotal": 1969,
+ "bills": 22179,
+ "voteBills": 1970,
+ "voteBillsTotal": 1970,
  "consensus": {
-  "total": 1969,
-  "wide": 1931,
+  "total": 1970,
+  "wide": 1932,
   "split": 133
  },
  "incomplete": false,
